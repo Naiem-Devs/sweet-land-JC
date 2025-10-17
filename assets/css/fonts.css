@@ -1,0 +1,111 @@
+@font-face {
+	font-family: "LaLuxesSerif";
+	src: url("../fonts/LaLuxesSerifW05-Regular.woff2") format("woff2"), url("../fonts/LaLuxesSerifW05-Regular.woff") format("woff");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "BDSans";
+	src: url("../fonts/BDSans-Regular.woff2") format("woff2"), url("../fonts/BDSans-Regular.woff") format("woff");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "BDSans";
+	src: url("../fonts/BDSans-Black.woff2") format("woff2"), url("../fonts/BDSans-Black.woff") format("woff");
+	font-weight: 900;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "BDSans";
+	src: url("../fonts/BDSans-Bold.woff2") format("woff2"), url("../fonts/BDSans-Bold.woff") format("woff");
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "BDSans";
+	src: url("../fonts/BDSans-Thin.woff2") format("woff2"), url("../fonts/BDSans-Thin.woff") format("woff");
+	font-weight: 100;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "BDScript";
+	src: url("../fonts/BDScript-Bold.woff2") format("woff2"), url("../fonts/BDScript-Bold.woff") format("woff");
+	font-weight: 700;
+	font-style: italic;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "BDScript";
+	src: url("../fonts/BDScript-Regular.woff2") format("woff2"), url("../fonts/BDScript-Regular.woff") format("woff");
+	font-weight: 400;
+	font-style: italic;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Citadel Script Std";
+	src: url("../fonts/CitadelScriptStd.woff2") format("woff2"), url("../fonts/CitadelScriptStd.woff") format("woff");
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Lovely May";
+	src: url("../fonts/LovelyMayItalic.woff2") format("woff2"), url("../fonts/LovelyMayItalic.woff") format("woff");
+	font-weight: normal;
+	font-style: italic;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Lovely May";
+	src: url("../fonts/LovelyMayRegular.woff2") format("woff2"), url("../fonts/LovelyMayRegular.woff") format("woff");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Lovely May";
+	src: url("../fonts/LovelyMayRegular.woff2") format("woff2"), url("../fonts/LovelyMayRegular.woff") format("woff");
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Lovely May";
+	src: url("../fonts/LovelyMayItalic.woff2") format("woff2"), url("../fonts/LovelyMayItalic.woff") format("woff");
+	font-weight: normal;
+	font-style: italic;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Lovely May Script";
+	src: url("../fonts/LovelyMayScript.woff2") format("woff2"), url("../fonts/LovelyMayScript.woff") format("woff");
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Lovely May Script";
+	src: url("../fonts/LovelyMayScript.woff2") format("woff2"), url("../fonts/LovelyMayScript.woff") format("woff");
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}

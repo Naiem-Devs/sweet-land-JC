@@ -1,0 +1,732 @@
+/* Big screen :1200px. */
+@media (min-width: 1201px) and (max-width: 1439px) {
+	.hero__content h1 {
+		font-size: 70px;
+	}
+
+	.hero-area {
+		min-height: 840px;
+	}
+
+	.memories__content ul p {
+		font-size: 15px;
+	}
+
+	.masse__content h1 {
+		margin-bottom: 50px;
+	}
+
+	.masse__content p {
+		max-width: 550px;
+	}
+
+	.masse__content {
+		padding: 50px;
+	}
+
+	.masse__content small {
+		margin-top: 70px;
+	}
+
+	.planing__image {
+	}
+
+	.planing__content {
+		padding-left: 50px;
+	}
+
+	.planing__content h1 {
+		font-size: 40px;
+	}
+
+	.footer__content {
+		padding: 90px 0 110px;
+	}
+
+	.swiper.swiper--one {
+		display: none;
+	}
+	.review__image__slider {
+		max-width: 580px;
+	}
+	.review__content {
+		padding: 70px 0;
+	}
+
+	.review__content p {
+		font-size: 18px;
+	}
+
+	.review__content h1 {
+		margin-bottom: 50px;
+	}
+	.gallery__area--slider {
+		background-size: 104%;
+	}
+}
+
+/* Normal screen :992px. */
+@media (min-width: 992px) and (max-width: 1200px) {
+	.header-area {
+		padding: 10px 0;
+	}
+	.logo-area {
+		max-width: 80px;
+	}
+	.menu-area ul {
+		gap: 20px;
+	}
+
+	.menu-area nav ul li a {
+		font-size: 14px;
+	}
+
+	.thm_btn {
+		font-size: 14px;
+	}
+
+	.menu-area {
+		gap: 22px;
+	}
+
+	.hero__content h1 {
+		font-size: 60px;
+		margin-bottom: 50px;
+	}
+
+	.about__content p {
+		font-size: 18px;
+	}
+
+	.about__content h1 {
+		margin-bottom: 50px;
+	}
+
+	.about__content {
+		padding: 80px 0 50px;
+	}
+
+	.memories-area {
+		padding: 100px 0;
+	}
+
+	.memories__content ul span {
+		font-size: 50px;
+		margin-bottom: 30px;
+	}
+
+	.memories__content ul p {
+		font-size: 15px;
+		max-width: 290px;
+	}
+
+	.memories__content ul {
+		margin: 70px 0 50px;
+	}
+
+	.memories__content > p {
+		font-size: 24px;
+		margin-bottom: 50px;
+	}
+
+	.masse__images {
+		display: none;
+	}
+
+	.masse__content {
+		width: 100%;
+	}
+
+	.masse__content h1 {
+		margin-bottom: 50px;
+	}
+
+	.masse__content small {
+		margin-top: 50px;
+	}
+
+	.wedding__content h1 {
+		font-size: 60px;
+		margin-bottom: 30px;
+	}
+
+	.wedding__content > div {
+		margin: 100px 0;
+	}
+
+	.wedding-area {
+		padding: 100px 0;
+	}
+
+	.planing__content {
+		padding-left: 30px;
+	}
+
+	.planing__content h1 {
+		font-size: 35px;
+	}
+
+	.planing__content ul li {
+		font-size: 11px;
+		max-width: 215px;
+	}
+
+	.planing__content p {
+		font-size: 16px;
+	}
+
+	.review__content p {
+		font-size: 18px;
+	}
+
+	h1 {
+		font-size: 40px;
+	}
+
+	.review__content h1 {
+		margin-bottom: 40px;
+	}
+
+	.blog__image {
+		height: 400px;
+		margin-bottom: 70px;
+	}
+
+	.blog-area {
+		padding-bottom: 50px;
+	}
+
+	.footer__content {
+		padding: 50px 0 70px;
+	}
+
+	.footer__content--info {
+		margin-bottom: 49px;
+	}
+
+	.swiper.swiper--one {
+		display: none;
+	}
+
+	.review__image__slider {
+		max-width: 495px;
+	}
+
+	.reviewSwiper,
+	.reviewSwiperReverce {
+		height: 871px;
+	}
+}
+
+/* Tablet screen :768px. */
+@media (min-width: 768px) and (max-width: 991px) {
+	.menu-area ul {
+		gap: 28px;
+	}
+
+	.menu-area {
+		gap: 40px;
+	}
+
+	.hero__content h1 {
+		font-size: 42px;
+		margin-bottom: 50px;
+	}
+
+	.logo-area {
+		max-width: 80px;
+	}
+
+	.header-area {
+		padding: 10px 0;
+	}
+
+	.hero__content h4 {
+		font-size: 18px;
+		margin-bottom: 70px;
+	}
+
+	.about__content p {
+		font-size: 18px;
+	}
+
+	.about__content h1 {
+		margin-bottom: 50px;
+	}
+
+	.about__content {
+		padding: 80px 0 50px;
+		margin: auto;
+	}
+
+	.memories-area {
+		padding: 100px 0;
+	}
+
+	.memories__content ul span {
+		font-size: 44px;
+		margin-bottom: 14px;
+	}
+
+	.memories__content ul p {
+		font-size: 14px;
+		max-width: 236px;
+	}
+
+	.memories__content ul {
+		margin: 70px 0 50px;
+	}
+
+	.memories__content > p {
+		font-size: 22px;
+		margin-bottom: 50px;
+	}
+
+	.masse__images {
+		display: none;
+	}
+
+	.masse__content {
+		width: 100%;
+	}
+
+	.masse__content h1 {
+		margin-bottom: 50px;
+	}
+
+	.masse__content small {
+		margin-top: 50px;
+	}
+
+	.wedding__content h1 {
+		font-size: 60px;
+		margin-bottom: 30px;
+	}
+
+	.wedding__content > div {
+		margin: 100px 0;
+	}
+
+	.wedding-area {
+		padding: 100px 0;
+	}
+
+	.planing__content {
+		padding-left: 0;
+		margin: auto;
+		width: 80%;
+	}
+
+	.planing__content h1 {
+		font-size: 35px;
+	}
+
+	.planing__content ul li {
+		font-size: 11px;
+		max-width: 215px;
+	}
+
+	.planing__content p {
+		font-size: 16px;
+	}
+
+	.review__content p {
+		font-size: 18px;
+	}
+
+	h1 {
+		font-size: 36px;
+	}
+
+	.review__content h1 {
+		margin-bottom: 40px;
+	}
+
+	.blog__image {
+		height: 330px;
+		margin-bottom: 70px;
+	}
+
+	.blog-area {
+		padding-bottom: 50px;
+	}
+
+	.footer__content {
+		padding: 50px 0 70px;
+		margin: auto;
+	}
+
+	.footer__content--info {
+		margin-bottom: 49px;
+		margin-inline: auto;
+		max-width: 100%;
+	}
+	.hero-area .container {
+		height: 100%;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+	.wedding__content p {
+		font-size: 18px;
+	}
+	.planing__image {
+		position: unset;
+		width: 80%;
+		margin: auto;
+	}
+
+	.blog__block p {
+		font-size: 16px;
+	}
+
+	.gallery__content {
+		margin-bottom: 0;
+	}
+
+	.gallery-area .row {
+		gap: 60px 0;
+	}
+
+	.gallery-area {
+		padding: 100px 0 120px;
+	}
+
+	.gallery__area--slider {
+		background-size: 300%;
+	}
+	.footer-area {
+		background-size: 313%;
+	}
+	.swiper.swiper--one,
+	.swiper.swiper--two {
+		display: none;
+	}
+	.review__image__slider {
+		width: 330px;
+		right: 10px;
+	}
+
+	.review__content {
+		padding: 50px 0;
+	}
+
+	img.review-img {
+		width: 70%;
+	}
+	.gallery__slider .gallery__block {
+		max-width: unset;
+		flex-direction: column;
+		justify-content: flex-start;
+	}
+}
+
+/* small screen :320px. */
+@media (max-width: 767px) {
+	.gallery__slider .gallery__block {
+		max-width: unset;
+		flex-direction: column;
+	}
+	.menu-area ul {
+		gap: 28px;
+	}
+
+	.menu-area {
+		gap: 40px;
+	}
+
+	.hero__content h1 {
+		font-size: 30px;
+		margin-bottom: 38px;
+	}
+
+	.logo-area {
+		max-width: 80px;
+	}
+
+	.header-area {
+		padding: 10px 0;
+	}
+
+	.hero__content h4 {
+		font-size: 16px;
+		margin-bottom: 38px;
+	}
+
+	.about__content p {
+		font-size: 18px;
+	}
+
+	.about__content h1 {
+		margin-bottom: 50px;
+	}
+
+	.about__content {
+		padding: 80px 0 50px;
+		margin: auto;
+	}
+
+	.memories-area {
+		padding: 80px 0;
+	}
+
+	.memories__content ul span {
+		font-size: 40px;
+		margin-bottom: 14px;
+	}
+
+	.memories__content ul p {
+		font-size: 12px;
+		max-width: 200px;
+		margin: auto;
+	}
+
+	.memories__content ul {
+		margin: 50px 0 40px;
+		flex-direction: column;
+		text-align: center;
+		gap: 40px 0;
+	}
+
+	.memories__content > p {
+		font-size: 18px;
+		margin-bottom: 50px;
+	}
+
+	.masse__images {
+		display: none;
+	}
+
+	.masse__content {
+		width: 100%;
+		padding: 65px 30px;
+	}
+
+	.masse__content h1 {
+		margin-bottom: 40px;
+	}
+
+	.masse__content p {
+		font-size: 18px;
+	}
+
+	.masse__content small {
+		margin-top: 50px;
+	}
+
+	.wedding__content h1 {
+		font-size: 52px;
+		margin-bottom: 30px;
+	}
+
+	.wedding__content > div {
+		margin: 100px 0;
+	}
+
+	.wedding-area {
+		padding: 100px 0;
+	}
+
+	.planing__content {
+		padding-left: 0;
+		margin: auto;
+		width: 80%;
+	}
+
+	.planing__content h1 {
+		font-size: 22px;
+	}
+
+	.planing__content ul li {
+		font-size: 11px;
+		max-width: 100%;
+	}
+
+	.planing__content p {
+		font-size: 16px;
+		padding: 0;
+	}
+
+	.review__content p {
+		font-size: 18px;
+	}
+
+	h1 {
+		font-size: 30px;
+	}
+
+	.review__content h1 {
+		margin-bottom: 40px;
+	}
+
+	.blog__image {
+		height: 310px;
+		margin-bottom: 70px;
+	}
+
+	.blog-area {
+		padding-bottom: 50px;
+	}
+
+	.footer__content {
+		padding: 0px 0 70px;
+		margin: auto;
+	}
+
+	.footer__content--info {
+		margin-bottom: 49px;
+		margin-inline: auto;
+		max-width: 100%;
+		flex-direction: column;
+		gap: 35px;
+		text-align: center;
+	}
+	.hero-area .container {
+		height: 100%;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+	.wedding__content p {
+		font-size: 18px;
+	}
+	.planing__image {
+		position: unset;
+		width: 95%;
+		margin: auto;
+	}
+
+	.blog__block p {
+		font-size: 16px;
+	}
+
+	.gallery__content {
+		margin-bottom: 0;
+	}
+
+	.gallery-area .row {
+		gap: 60px 0;
+	}
+
+	.gallery-area {
+		padding: 80px 0 100px;
+	}
+
+	.gallery__area--slider {
+		background-size: 230%;
+	}
+
+	.gallery__area--slider .container {
+		width: 100%;
+		max-width: 100%;
+	}
+	.footer-area {
+		background-size: 313%;
+	}
+	.footer-area {
+		background-size: 261%;
+	}
+
+	.hero-area {
+		height: auto;
+		padding: 150px 0 80px;
+		overflow: hidden;
+	}
+
+	.hero__content h2 {
+		font-size: 30px;
+	}
+
+	.about__content span {
+		font-size: 30px;
+	}
+	.about__content.v2 h3 {
+		font-size: 20px;
+	}
+
+	.planing__content > div {
+		flex-direction: column;
+		gap: 20px;
+		align-items: baseline;
+	}
+
+	.planing-area {
+		background-size: 355%;
+	}
+
+	.review__content span {
+		font-size: 28px;
+	}
+
+	.blog__block i {
+		margin-bottom: 15px;
+	}
+
+	.blog__block h6 {
+		margin-bottom: 16px;
+	}
+	.gallery__block a p {
+		font-size: 16px;
+	}
+	.review__image__slider {
+		position: relative;
+		width: 100%;
+		flex-direction: column;
+		margin-top: 30px;
+	}
+
+	.reviewSwiper,
+	.reviewSwiperReverce {
+		height: auto;
+	}
+
+	.review__content {
+		padding: 50px 20px;
+	}
+
+	.review-area .container {
+		max-width: 100%;
+		width: 100%;
+		padding: 0;
+	}
+
+	.review-area .row {
+		flex-direction: column-reverse;
+	}
+	.swiper.swiper--three,
+	.swiper.swiper--two {
+		display: none;
+	}
+	img.review-img {
+		width: 100%;
+	}
+}
+
+/* Large Mobile screen :480px. */
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+	.container {
+		width: 450px;
+	}
+}
+
+@media only screen and (max-width: 992px) {
+	.aos-animate {
+		-o-transition-property: none !important;
+		-moz-transition-property: none !important;
+		-ms-transition-property: none !important;
+		-webkit-transition-property: none !important;
+		transition-property: none !important;
+
+		-o-transform: none !important;
+		-moz-transform: none !important;
+		-ms-transform: none !important;
+		-webkit-transform: none !important;
+		transform: none !important;
+
+		-webkit-animation: none !important;
+		-moz-animation: none !important;
+		-o-animation: none !important;
+		-ms-animation: none !important;
+		animation: none !important;
+	}
+}
